@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Latihanproyek</string>
+    <string name="desc_pendaftaran">Ikon untuk menu pendaftaran</string>
+    <string name="desc_jadwal">Ikon untuk menu jadwal</string>
+    <string name="desc_rumah_sakit">Ikon untuk menu lokasi rumah sakit</string>
+    <string name="desc_profil">Ikon untuk menu profil</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

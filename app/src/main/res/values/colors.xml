@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="soft_green">#EAF7EE</color>   <!-- background sangat soft -->
+    <color name="green_light">#CDEDD3</color>  <!-- accent ringan -->
+    <color name="green_mid">#7ECC90</color>
+    <color name="green_dark">#2F7A4A</color>  <!-- nav background -->
+    <color name="dark_green">#21623B</color>  <!-- teks utama -->
+    <color name="white">#FFFFFF</color>
+    <color name="soft_greenHM">#DFFFE0</color>
+    <color name="dark_greenHM">#006400</color>
+</resources>
+
+
